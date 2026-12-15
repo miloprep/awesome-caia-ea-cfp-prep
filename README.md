@@ -26,8 +26,16 @@ Maintained by [MiloPrep](https://www.miloprep.com) under the MIT License.
 ## Official Awarding-Body Links
 
 - **CAIA Association:** [CAIA Curriculum & Exam](https://caia.org/programs/the-caia-charter) · [CFA Stackable Credential Program](https://caia.org/programs/stackable-credential)
-- **IRS (Enrolled Agent):** [IRS Become an Enrolled Agent](https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent) · [Treasury Circular No. 230 (PDF)](https://www.irs.gov/pub/irs-pdf/pcir230.pdf) · [Prometric SEE Portal](https://www.prometric.com/irs)
+- **IRS (Enrolled Agent):** [IRS Become an Enrolled Agent](https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent) · [Treasury Circular No. 230 (PDF)](https://www.irs.gov/pub/irs-pdf/pcir230.pdf) · [PSI Services SEE Portal](https://test-takers.psigov.us/irs/overview/program-info/general-information)
 - **CFP Board:** [CFP Certification Overview](https://www.cfp.net/get-certified/certification-process) · [CFP Exam Principal Knowledge Topics](https://www.cfp.net/get-certified/certification-process/exam-requirement/about-the-cfp-exam/what-youll-be-tested-on) · [Code of Ethics & Standards of Conduct](https://www.cfp.net/ethics/code-of-ethics-and-standards-of-conduct)
+
+---
+
+## Free Printable Reference PDFs (No Sign-Up)
+
+- **[CAIA Alternatives, Waterfall & Hedge Fund Formula Sheet (4-Page PDF)](https://www.miloprep.com/downloads/reference-sheets/caia-formula-sheet.pdf)** — 12 verified Level I & II formulas (DPI/RVPI/TVPI, 4-tier European waterfall catch-up, HWM fees, Real Estate NOI/DSCR, Commodity roll yield, AR(1) unsmoothing) and syllabus weights.
+- **[EA IRS Circular 230 & Key Tax Procedures Quick-Reference Sheet (4-Page PDF)](https://www.miloprep.com/downloads/reference-sheets/ea-circular-230-quick-reference.pdf)** — Circular 230 §§10.20–10.51, Form 2848 vs. 8821, 72-hr CPE renewal rules, Statutes of Limitations, FTF/FTP penalty caps, S-Corp vs. Partnership debt basis, and IRS form matrix.
+- **[CFP 8-Domain Formulas & Financial Planning Quick-Reference Sheet (4-Page PDF)](https://www.miloprep.com/downloads/reference-sheets/cfp-formula-sheet.pdf)** — 12 verified planning formulas & statutory rules (Real Rate, 28/36 Ratios, Tax-Equivalent Yield, Coinsurance, Dual-Basis Gifts, Fiduciary Duty) plus CFP Board's 7-Step Process and 8-domain weights.
 
 ---
 
